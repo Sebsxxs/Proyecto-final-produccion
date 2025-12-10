@@ -1,0 +1,57 @@
+ body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #F8F8FF;
+            color: #333333;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #696969;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        header img {
+            width: 70px;
+            }
+        h2 {
+            font-family: 'roboto', sans-serif;
+            color: #0077cc;
+        }
+        img {
+            width: 40%;
+            border-radius: 10px;
+            
+        }
+        figure {
+            text-align: center;
+        }
+        figcaption {
+            font-size: 14px;
+            color: #555;
+            margin-top: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        footer {
+              background-color: #696969;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+        footer img {
+
+            width: 70px;
+            height: auto;}
